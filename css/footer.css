@@ -1,0 +1,42 @@
+.footer {
+  padding: 100px 0;
+  background: #2e2f42;
+}
+
+.footer .container {
+  display: flex;
+  align-items: flex-start;
+}
+
+.footer .logo {
+  margin-bottom: 16px;
+  color: #f4f4fd;
+}
+
+.footer-info {
+  margin-right: 120px;
+}
+
+.footer-desc {
+  max-width: 264px;
+  color: #f4f4fd;
+}
+
+.footer .social-list {
+  gap: 16px;
+}
+
+.footer-social-link {
+  border-radius: 20px;
+}
+
+.footer-social-link:hover,
+.footer-social-link:focus {
+  background-color: #31d0aa;
+}
+
+.footer-social-name {
+  margin-bottom: 16px;
+  font-weight: 500;
+  color: #fff;
+}
