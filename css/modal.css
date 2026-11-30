@@ -83,8 +83,6 @@
 }
 
 .modal-btn-icon {
-  transition-duration: 250ms;
-  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .modal-caption {
@@ -97,6 +95,11 @@
 .modal-form-field {
   margin-bottom: 8px;
 }
+
+.modal-form-field-comment {
+  margin-bottom: 16px;
+}
+
 .modal-form-label {
   display: block;
   margin-bottom: 4px;
@@ -116,6 +119,7 @@
   height: 40px;
 
   font-size: 16px;
+  line-height: 1.5;
 
   outline: transparent;
   background-color: transparent;
@@ -130,6 +134,7 @@
 .modal-form-input:focus {
   border-color: #4d5ae5;
 }
+
 .modal-form-icon {
   position: absolute;
   top: 50%;
@@ -176,19 +181,21 @@
 .modal-form-agreement {
   margin-bottom: 24px;
 }
+
 .modal-form-policy {
   font-size: 12px;
   line-height: 1.17;
   letter-spacing: 0.04em;
   color: #8e8f99;
 }
+
 .modal-form-checkbox {
   display: inline-flex;
   justify-content: center;
   align-items: center;
 
-  width: 14px;
-  height: 14px;
+  width: 16px;
+  height: 16px;
   margin-right: 8px;
 
   border-radius: 2px;
@@ -197,9 +204,15 @@
   transition: 250ms cubic-bezier(0.4, 0, 0.2, 1);
   transition-property: border-color, background-color;
 }
+
 .checkbox:checked + .modal-form-policy > .modal-form-checkbox {
   border-color: transparent;
   background-color: #404bbf;
+}
+
+.checkbox:focus-visible + .modal-form-policy > .modal-form-checkbox {
+  outline: 2px solid #4d5ae5;
+  outline-offset: 2px;
 }
 
 .modal-form-checkbox-icon {
@@ -215,8 +228,9 @@
   .modal-form-checkbox-icon {
   opacity: 1;
 }
+
 .modal-form-policy-link {
-  line-height: 1.33333;
+  line-height: 1.17;
   text-decoration: underline;
   text-decoration-skip-ink: none;
   color: #4d5ae5;
